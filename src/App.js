@@ -16,12 +16,12 @@ function App() {
   return (
     <>
       <Routes>
-        <Route path='/food2' element={<Layout />}>
-          <Route index element={<Home />} />
-          <Route path='about' element={<About text={text} />} />
-          <Route path='contacts' element={<Contacts />} />
-          <Route path='food2/:name' element={<Category />} />
-          <Route path='meal/:id' element={<Recipe />} />
+        <Route path='/' element={<Layout />}>
+          <Route path='/food2' element={<Home />} />
+          <Route path='/about' element={<About text={text} />} />
+          <Route path='/contacts' element={<Contacts />} />
+          <Route path='/category/:name' element={<Category />} />
+          <Route path='/meal/:id' element={<Recipe />} />
           <Route path='*' element={<NotFound />} />
         </Route>
       </Routes>

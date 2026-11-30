@@ -4,7 +4,7 @@ import './Header.css';
 function Header(){
     return <div className="header">
         <div className="wrap">
-            <div className="logo"><Link to="/">Food</Link></div>
+            <div className="logo"><Link to="/food2">Food</Link></div>
             <div className="right">
                 <ul>
                     <li><Link to="/about">About</Link></li>
