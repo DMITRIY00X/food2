@@ -16,7 +16,7 @@ function App() {
   return (
     <>
       <Routes>
-        <Route path='/' element={<Layout />}>
+        <Route path='/food2' element={<Layout />}>
           <Route index element={<Home />} />
           <Route path='about' element={<About text={text} />} />
           <Route path='contacts' element={<Contacts />} />
